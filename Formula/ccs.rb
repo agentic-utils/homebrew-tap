@@ -5,21 +5,21 @@
 class Ccs < Formula
   desc "Coding CLI Sessions: launch, watch, search and resume Claude Code and Codex sessions"
   homepage "https://github.com/agentic-utils/ccs"
-  version "0.273.2"
+  version "0.273.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.2/ccs_darwin_amd64.tar.gz"
-      sha256 "3c89a8a2b8eb1f4a4b904c4f41a1442486232ccf67d01c32376414da654dcf90"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.3/ccs_darwin_amd64.tar.gz"
+      sha256 "726f71ddd9feac894720292beaf280251cf074721bf3a996b20995dd8c1e9933"
 
       define_method(:install) do
         bin.install "ccs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.2/ccs_darwin_arm64.tar.gz"
-      sha256 "2e4b504aadf6a610b0c49f017dd9db27bc239162cd1eb509909cabed1c59ab47"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.3/ccs_darwin_arm64.tar.gz"
+      sha256 "aaa3725eca24341d27f8b9000a7ae6a34759a5d1ea8399b85c2d97a4af34a6c8"
 
       define_method(:install) do
         bin.install "ccs"
@@ -29,15 +29,15 @@ class Ccs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.2/ccs_linux_amd64.tar.gz"
-      sha256 "8c3baaf7ebecc2c2555cda541f478cc611f61a7ccce89da953be2f00c0844aad"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.3/ccs_linux_amd64.tar.gz"
+      sha256 "16fd8043091d4fe64d22133b2da62e3bbb40442a409036fb0751e47dffaa3f56"
       define_method(:install) do
         bin.install "ccs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.2/ccs_linux_arm64.tar.gz"
-      sha256 "d2326b8974a6490e3d2d4c0e6585588cac8be05601cf1bf12449e904e4184fa4"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.273.3/ccs_linux_arm64.tar.gz"
+      sha256 "963983911d9c1b85a60264c236436b73be297d3581cff13f38685043e1ba6f03"
       define_method(:install) do
         bin.install "ccs"
       end
