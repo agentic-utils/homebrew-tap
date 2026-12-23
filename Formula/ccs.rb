@@ -5,21 +5,21 @@
 class Ccs < Formula
   desc "Coding CLI Sessions: launch, watch, search and resume Claude Code and Codex sessions"
   homepage "https://github.com/agentic-utils/ccs"
-  version "0.302.1"
+  version "0.302.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.1/ccs_darwin_amd64.tar.gz"
-      sha256 "59d21ba906a46b88f700a9f48bdf02533c06ea393028a67b587e02f9a752655f"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.2/ccs_darwin_amd64.tar.gz"
+      sha256 "4bf796da67fd14d53b1e01b89b75d3f20295907127897128dd62f9499bb920b9"
 
       define_method(:install) do
         bin.install "ccs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.1/ccs_darwin_arm64.tar.gz"
-      sha256 "b412043a5114a6f98a7bcf2fa702f78f6f160e1e92cb3f75cadab2cdfe2daaa1"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.2/ccs_darwin_arm64.tar.gz"
+      sha256 "297a1d8c9077e184164270b471740fa7751123abfffef4bfd5217022f7b34ba2"
 
       define_method(:install) do
         bin.install "ccs"
@@ -29,15 +29,15 @@ class Ccs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.1/ccs_linux_amd64.tar.gz"
-      sha256 "2d27ff2fdbfcf72358c3bdd6704f4cc2d22632dc2cd2013601135ae0c961c9a6"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.2/ccs_linux_amd64.tar.gz"
+      sha256 "46ced72be353416e2ca875790da9ee56730f59ccdc4f9d1ecaa062b4337e0883"
       define_method(:install) do
         bin.install "ccs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.1/ccs_linux_arm64.tar.gz"
-      sha256 "8895307ae366e897c1feedfd69a7c36675eb6edf4741aa7379a0c27e6a137ac6"
+      url "https://github.com/agentic-utils/ccs/releases/download/v0.302.2/ccs_linux_arm64.tar.gz"
+      sha256 "aa5060e0ca37414ba601457516c38d5088c807c0c6247f8350b95f8b5e219f4a"
       define_method(:install) do
         bin.install "ccs"
       end
@@ -45,7 +45,7 @@ class Ccs < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       On macOS, run this once so ccs://session/<name> links switch to that session's tab:
         ccs link install
     EOS
